@@ -18,3 +18,8 @@
 - [独立审查及P1/P2计划](../02-research/P0-01-independent-review.md) 已提交并回读；P0未通过，ChatGPT原始全文及原始引用链待恢复。
 - [Gemini G01任务](https://docs.google.com/document/d/1Av9rbhU6fMC1bDSvHG0Duwel1I083x_OxmCPXd_AOeY/edit) 已创建、写入并回读，文本一致；Gemini实际读取与回传尚未验证。
 - Gemini报告及三张原图已读取；原始文件保留。不冻结产品形态、容量、售价或可微波等性能。继续公开市场研究与VOC取证，资料不足时再请求真实导出。
+
+## 2026-12-14 PT｜P0-00 原始成果补充归档
+- [ChatGPT V1原始研究转写](../01-inputs/chatgpt-original/research-v1.md) 与 [引用及原图索引](../01-inputs/chatgpt-original/evidence-assets.md) 已写入并精确文本回读；三组PNG已上传Drive并核对大小。
+- 原始需求、完整章节结构、表格、设计模型、生成指令及已知风险已保存；非逐字平台导出，部分历史引用精确URL及评论原文缺失，需P0-01定向复核。
+- 不覆盖P0-01既有交付，不重置任务、不冻结产品，不将归档视为P0阶段门通过。P0-01可直接读取新增文件继续对照审查及G01协作。
