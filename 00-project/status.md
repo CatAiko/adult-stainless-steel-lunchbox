@@ -13,3 +13,8 @@
 已确认方向：目标为 Amazon US 中高端成人不锈钢午餐盒；不预设结构；优先不锈钢与硅胶；Gemini 主责生图；ChatGPT 主责研发总控及正式交付；采用 Google Drive 交换与 GitHub 版本管理。
 未确认：产品形态、容量、尺寸、连接结构、售价、成本、重量、加热能力、最终 CMF。此前概念仅作研究输入。
 限制：未验证 Gemini 自动双向任务调用；未完成 Amazon 原始评论/销量分析、供应商工艺、样机、专利与商业验证。不得提前宣称产品定型或市场胜出。
+
+## 2026-12-14 PT｜P0-01 部分交付
+- [独立审查及P1/P2计划](../02-research/P0-01-independent-review.md) 已提交并回读；P0未通过，ChatGPT原始全文及原始引用链待恢复。
+- [Gemini G01任务](https://docs.google.com/document/d/1Av9rbhU6fMC1bDSvHG0Duwel1I083x_OxmCPXd_AOeY/edit) 已创建、写入并回读，文本一致；Gemini实际读取与回传尚未验证。
+- Gemini报告及三张原图已读取；原始文件保留。不冻结产品形态、容量、售价或可微波等性能。继续公开市场研究与VOC取证，资料不足时再请求真实导出。
