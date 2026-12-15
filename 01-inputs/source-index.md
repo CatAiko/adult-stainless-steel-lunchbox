@@ -16,3 +16,7 @@ Google Drive 资料根目录（私有）：https://drive.google.com/drive/folder
 
 ## P0-00 补档（2026-12-14 PT）
 ChatGPT 原始三组 PNG 已上传 [Product Visuals](https://drive.google.com/drive/folders/123iim1hiZMZvolLjNIHT8MsiMHBtBUmm)，与 Gemini 三张 JPEG 分别命名。原始需求、V1 各章节、表格、评价模型、中文及实际英文生图指令、风险与历史引用已在 chatgpt-original/ 归档。交互图与示意采用文字转写，非逐字平台导出；部分历史引用和评论原文未恢复。P0-01 已读取 Gemini 文档和三图，详见 [独立审查](../02-research/P0-01-independent-review.md)。保留现有审查状态，不因归档自动通过阶段门。
+
+
+## P0-01 续研状态（2026-12-14 PT）
+S001 已读取转写全文、引用索引，三组PNG已下载并视觉检查（1254×1254，大小与索引一致）；S002–S005 已于前轮读取。原始引用历史快照与完整元数据部分缺失，新增公开证据不等同恢复旧快照。新增正式记录：[续研与独立复审](../02-research/P0-01-cross-audit-and-P1-P2-seed-review.md)、[竞品种子](../02-research/P1-01-public-competitor-seed.csv)、[VOC种子](../02-research/P2-01-public-voc-seed.csv)。原始文件及历史状态保留。
