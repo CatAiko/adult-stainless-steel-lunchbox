@@ -11,4 +11,4 @@ Joint ChatGPT and Gemini product research, innovation, and industrial design for
 - [Google Drive 研发资料](https://drive.google.com/drive/folders/1itja7OQ3toz_cwGG9mF8nawi7rzU2_f0)
 
 ## 当前状态
-P0 初始化。下一步独立审查 ChatGPT 与 Gemini 原始研究、核实证据及数据缺口，再开展市场与消费者研究。Gemini 主责最终生图，ChatGPT 主责研发总控与正式交付。现有概念不代表定型，后续目录按实际成果创建。
+P0-01 双方原始成果已读取并完成初步独立交叉审查，G01 待回传，P0 阶段门仍开放。P1/P2 已开展首批公开竞品与逐条 VOC 研究（非 Amazon 全量市场样本）。详见 [当前任务](00-project/status.md) 及 [续研审查](02-research/P0-01-cross-audit-and-P1-P2-seed-review.md)。Gemini 主责最终生图，ChatGPT 主责研发总控与正式交付。现有概念不代表定型，后续目录按实际成果创建。
