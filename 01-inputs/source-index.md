@@ -4,7 +4,7 @@ Google Drive 资料根目录（私有）：https://drive.google.com/drive/folder
 
 | ID | 原始资料 | 位置 | 状态 |
 |---|---|---|---|
-| S001 | ChatGPT 原始研究与概念设计 | ChatGPT 项目“成人不锈钢午餐盒｜产品研发”原始对话 | 待重新核查引用与论证，非正式结论 |
+| S001 | ChatGPT 原始研究与概念设计 | [V1研究报告](chatgpt-original/research-v1.md)；[引用及原图索引](chatgpt-original/evidence-assets.md) | P0-00 已归档并回读；历史引用部分缺原始URL，非正式结论 |
 | S002 | Gemini 原始研究文档 | https://docs.google.com/document/d/19MsqDSW-o85HfiO8ikiPKTeOQua-kbUS9wh7AFts5Es/edit | 文件存在与归档已核实，正文待审查 |
 | S003 | Gemini 原始效果图1 | https://drive.google.com/file/d/1fm-zorYSw7qhPLhZFbYmFyOe0pci-qzo/view | 文件存在，视觉内容待审查 |
 | S004 | Gemini 原始效果图2 | https://drive.google.com/file/d/1inwLRfTNXfeAPgQRqOfTWMxignfXfZXU/view | 文件存在，视觉内容待审查 |
@@ -13,3 +13,6 @@ Google Drive 资料根目录（私有）：https://drive.google.com/drive/folder
 协作目录：https://drive.google.com/drive/folders/1fTQRqZ4gOHbbQqY3uKweRArGgSH5_ADo
 最终交付目录：https://drive.google.com/drive/folders/117JaUIZfP5SRODr6bHucgoRRmbmrXbFI
 原始文件仅移动分类，未修改内容或权限。真实 Amazon 市场导出、原始 VOC、供应商报价等尚未取得，后续根据缺口补齐。
+
+## P0-00 补档（2026-12-14 PT）
+ChatGPT 原始三组 PNG 已上传 [Product Visuals](https://drive.google.com/drive/folders/123iim1hiZMZvolLjNIHT8MsiMHBtBUmm)，与 Gemini 三张 JPEG 分别命名。原始需求、V1 各章节、表格、评价模型、中文及实际英文生图指令、风险与历史引用已在 chatgpt-original/ 归档。交互图与示意采用文字转写，非逐字平台导出；部分历史引用和评论原文未恢复。P0-01 已读取 Gemini 文档和三图，详见 [独立审查](../02-research/P0-01-independent-review.md)。保留现有审查状态，不因归档自动通过阶段门。
