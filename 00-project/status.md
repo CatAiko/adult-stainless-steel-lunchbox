@@ -45,3 +45,9 @@
 - 数据验收通过；P2探索性交付通过；P0 G01未见返回稿（Drive协作目录本轮回读只有任务文件），Gemini实际独立评审、工厂报价、样机、成人愿付价及合规/热功能仍缺。可开展 P3 概念研究，不通过最终选型及立项门。无需重复大规模数据采集。
 
 - P2正式交付提交 a68305cc52a333352de091d570f24bed8b2356d7 已逐文件精确回读（9文件）并验证main。原始Lite ZIP另存项目私有Drive原始研究目录，[原包](https://drive.google.com/file/d/1ajqmQGkjEaCOP5UZhn1a6hgz_22fSthL/view)，目录回读476318 bytes与本地一致，未更改共享状态（未重新下载校验SHA）。[G01](https://docs.google.com/document/d/1Av9rbhU6fMC1bDSvHG0Duwel1I083x_OxmCPXd_AOeY/edit) 追加数据源、固定提交链接和先独立审查再比较的任务，原文及新增段落逐段回读通过；Gemini实际读取/执行/返回仍未验证。
+
+## 2026-12-16 PT｜G01回传验收与P3概念初筛
+- 起点 570a72a6cfb71cf9736dccaed519e12f38b0794f，已实际找到并读取 [G01-return v1](https://docs.google.com/document/d/16-mf90SQboJSvXUaeWJpLMCo7BCB0zQd54w24T4MxH0/edit)（379段，含表格单元格），原稿保留。人工跨AI文档交换已验证，不等于自动调用。
+- [G01交叉审查](../02-research/P0-01-G01-cross-review.md)；[复核代码](../02-research/G01-reaudit.py)、[复核输出](../02-research/G01-reaudit-output.txt)、[评论ID索引](../02-research/G01-ledger-ids.json)。24/24 Amazon评论ID/日期/星级对应原表，19已精选/5全量补充，4处引文非严格逐字；全量成人自动编码缺可复算规则，不能采信频率作偏好率。修正P1 N03中位数口径、ezCater两个65%（官方图表确有轻食/零食65%）、KOVA排水/质量未验证等。通过G01交付（有条件），P0原始资料及沟通缺口阶段完成，历史引用元数据缺项保留。P1/P2探索性证据可进入P3。
+- [P3-02产品机会、轻量纸面比较及三条候选](../02-research/P3-02-concept-shortlist.md)，[计算代码](../02-research/P3-02-screen.py)和[结果](../02-research/P3-02-screen-output.txt)。R-A自由主仓＋独立杯（C2可选），R-B真正独立可减件主副盒，R-C成人一盖分格；C5移盘保留备选；Flat-Snap底垫是跨路线附件而非新架构。三案不是三款量产SKU，不确定胜者。全部尺寸/价格/重量/材料及热功能仍未冻结，几何和成本均情景演算非样机或报价。
+- [G02 Gemini概念和视觉表达任务](../02-research/G02-gemini-concept-task.md)，先三案独立表达，每案少量母图及开盖图，不能视为定案；最终效果图仍由Gemini主责。P3已完成纸面初筛，待G02方案/图稿和实物验证/商业成本/用户路线决策；不启动量产开模。P4定义、P5工业设计与工程、P6 Gemini最终图集、P7立项交付依章程执行。

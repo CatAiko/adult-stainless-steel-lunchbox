@@ -1,0 +1,21 @@
+rectangular core 190×130×45: upper bound 1111.5 ml; illustrative 85% fill 944.8 ml
+rectangular core 190×130×48: upper bound 1185.6 ml; illustrative 85% fill 1007.8 ml
+rectangular core 190×130×55: upper bound 1358.5 ml; illustrative 85% fill 1154.7 ml
+rectangular core 190×130×60: upper bound 1482.0 ml; illustrative 85% fill 1259.7 ml
+sauce pod: bounding envelope 87.5 ml; core after subtraction 1098.1 ml; 85% illustration 933.4 ml
+side pod: bounding envelope 315.0 ml; core after subtraction 870.6 ml; 85% illustration 740.0 ml
+inset tray: bounding envelope 327.2 ml; core after subtraction 858.3 ml; 85% illustration 729.6 ml
+Note envelope subtraction is an illustration, not true displacement; unused area, rotation and shape matter.
+equal footprint upper module 300ml: ideal depth 12.1 mm; compact 130×100 footprint 23.1 mm
+equal footprint upper module 450ml: ideal depth 18.2 mm; compact 130×100 footprint 34.6 mm
+same footprint 900 ml main ideal depth 36.43724696356275
+core geometry split 125×130×48 main & two 65×65×48 ideal ml: 780.0 202.8
+KOVA envelope calculations, not CAD:
+1489.17 439.04 138.8772448445904
+KOVA reported BOM sum 949.6
+price / base landed ceiling / stress landed ceiling (USD)
+24.99 5.41 2.50
+29.99 7.66 4.40
+34.99 9.91 6.30
+39.99 12.16 8.20
+44.99 14.41 10.10

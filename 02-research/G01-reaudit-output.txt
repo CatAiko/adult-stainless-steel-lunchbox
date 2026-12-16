@@ -1,0 +1,63 @@
+02 total rows/clicks 112 505982
+adult_or_general 17 median 25.97 ge35 2 ge40 0 20-<30 click share 80.4
+stacked click share 6.68
+adult_core 30 median 25.17 ge35 4 ge40 0 20-<30 click share 71.11
+stacked click share 9.14
+03 total rows/clicks 64 29265
+adult_or_general 30 median 25.765 ge35 5 ge40 4 20-<30 click share 70.14
+stacked click share 7.48
+adult_core 31 median 25.56 ge35 5 ge40 4 20-<30 click share 71.64
+stacked click share 12.11
+VOC scope sizes {'adult_stainless_A': 2216, 'adult_stainless_B_ref': 311, 'control_group_glass': 275, 'control_group_child': 192}
+ledger id/date/stars matching
+1 RAH1LVMEXKRAB B096WC6V2Z B096WC6V2Z 2026-04-27 1 N
+2 RU2PLP3NAODAS B0BYPFQJ85 B0BYPFQJ85 2026-09-02 2 Y
+3 RKV4A9UROQZ5M B0BYPFQJ85 B0DF34993F 2026-11-10 1 N
+4 R1SPAAJYI2ON4N B0BYPFQJ85 B0DF32BVRR 2026-10-30 5 Y
+5 R3PJHMIXLL1CHT B0BDB6PNV8 B0BD9C21GP 2025-05-15 1 Y
+6 RYET6J67BJE5K B096WC6V2Z B096WC6V2Z 2026-10-23 2 Y
+7 R1RZTNT2HKOMTP B096WC6V2Z B096WKYTT2 2026-09-14 3 Y
+8 R3L95ZZSQCD8Z B096WC6V2Z B096WC6V2Z 2026-05-06 2 N
+9 RJGJS0LBSMEF B086VGB1LN B07SR49JCG 2026-09-09 1 Y
+10 R27FDV3PJV4H9P B086VGB1LN B07SR49JCG 2026-08-04 1 N
+11 R4HJU4DTO3Y1V B086VGB1LN B07XY7ZRMH 2026-05-05 1 Y
+12 R3VASAYFSU4PQH B09FY7SFHF B09FY7SFHF 2025-10-01 1 Y
+13 R1AOPOL3UFGEV2 B09FY7SFHF B09FY7SFHF 2024-09-04 5 Y
+14 RG4UWQ61DFHR3 B0716B2ZFK B0716B2ZFK 2025-09-04 1 Y
+15 R17A3GAL48HZMU B0716B2ZFK B0716B2ZFK 2025-08-17 2 Y
+16 RBL5GOKIPWV4K B0716B2ZFK B0716B2ZFK 2025-08-14 1 N
+17 R25E8VUADHP1IE B0D1C2FHH4 B0D1C2FHH4 2026-09-14 3 Y
+18 R2F2HSBSSXUKSX B09N6MPH71 B0762TFXKS 2026-07-21 3 Y
+19 ROPI38ENRCREL B0H2CHMHKP B0H2CHMHKP 2026-11-12 4 Y
+20 R2NW3KLXYJESPM B0H2CHMHKP B0H2CHMHKP 2026-11-25 3 Y
+21 R3FA43C5UPCX31 B0GXZ5QS9Z B0GXZFC2D9 2026-11-22 5 Y
+22 R36NP5J501TT9X B0GXZ5QS9Z B0GXZ8PRFH 2026-10-19 3 Y
+23 R2U2MR9T3R8VJ2 B0F9LK4ZNK B0F9LK4ZNK 2026-08-01 1 Y
+24 R1FH1TELMIACPC B07177LV2V B072PVSXS1 2026-10-29 3 Y
+work_relationship_cue 197 / 2527 not age evidence
+wide_adult_cue 315 / 2527 not age evidence
+child_school_cue 716 / 2527 not age evidence
+work_relationship_cue against manually coded 330
+work_relationship_cue  False  True 
+context                            
+A                          6     16
+C                         71      0
+M                          1      1
+S                         51      2
+U                        175      7
+wide_adult_cue against manually coded 330
+wide_adult_cue  False  True 
+context                     
+A                   2     20
+C                  69      2
+M                   0      2
+S                  46      7
+U                 168     14
+child_school_cue against manually coded 330
+child_school_cue  False  True 
+context                       
+A                    22      0
+C                    10     61
+M                     0      2
+S                    49      4
+U                   168     14

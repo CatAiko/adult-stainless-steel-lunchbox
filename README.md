@@ -15,3 +15,5 @@ P0-01 双方原始成果已读取并完成初步独立交叉审查，G01 待回�
 
 
 2026-12-15：P1真实业务数据已验收，核心市场深度研究见 [P1-02](02-research/P1-02-market-deep-research.md)；下一步 [P2定向评论采集](02-research/P2-Data-01-collection-task.md)（[ASIN列表](02-research/P2-Data-01-target-ASIN.csv)）。P2完整阶段门尚未通过，未冻结方案。
+
+2026-12-16：G01回传实际验收并交叉审查（P0协作及原始资料阶段完成，部分历史引文元数据缺口保留）；P1/P2探索性研究有效。当前进入P3概念表达与比较：[G01审查](02-research/P0-01-G01-cross-review.md) / [P3-02三条研究候选](02-research/P3-02-concept-shortlist.md) / [G02任务](02-research/G02-gemini-concept-task.md)。P3未最终选型，尺寸/价格/材料/工程性能及图稿不冻结；详见状态记录。最终交付按章程P4–P7逐步推进。

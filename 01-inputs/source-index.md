@@ -28,3 +28,6 @@ S006：用户上传 [Adult_Stainless_Steel_Lunchbox_P1_ChatGPT_Analysis_Lite_202
 S007：用户上传 [Adult_Stainless_Steel_Lunchbox_P2_VOC_Lite_20261216.zip](https://chatgpt.com/library?file_id=libfile_5e83d68e39bc81918eef954668c756f2&account_id=personal)，SHA256 659597d137ae132eab1b525e223592363daaa9cd26cb7aaec91c10eb60f9cde4。6文件CRC通过；目标24条与P1一致；2994条唯一review_id合并表、370精选、采集日志及说明。日志报告23/24成功、133共享去重，原始XLSX用户本地保留；本轮未独立访问每条Amazon评论。精选与全量字段精确匹配，采集页与购买变体不等同。原始包不覆盖、不把全文评论复制入仓库。研究：[P2-01](../02-research/P2-01-consumer-voc-deep-research.md)，含401条审阅（370主样本＋31定向补强），编码与复算文件。供应商报价及样机仍未取得。
 
 S007 同一原始Lite ZIP 已上传项目私有 Drive Original Research：[原文件](https://drive.google.com/file/d/1ajqmQGkjEaCOP5UZhn1a6hgz_22fSthL/view)，目录读取名称、MIME、文件ID及476318 bytes与源一致，不更改权限；上传后尚未重新下载比对哈希。Gemini G01文档已增加此链接，实际对方访问和回传待验证。
+
+## G01 return（2026-12-16 PT）
+S008：[G01-return｜Gemini 独立市场补证、P2 评论反证与候选方案研发｜v1](https://docs.google.com/document/d/16-mf90SQboJSvXUaeWJpLMCo7BCB0zQd54w24T4MxH0/edit)，项目私有协作目录实际读取，379段（包含表格单元格），Docs revision AIABs59Jopoyt2nHLo6fDjUlmimdfW7MpDTW7hAm2YcoGoxWwkBqH1m_ZKBO1EPcpaaxt4iZHiRon5JiUOaiQWfECQLvFJQJTvvqUtGorv8。原文件不覆盖，G01人工回传验收有条件通过，[独立审查](../02-research/P0-01-G01-cross-review.md)含24条ID/日期/星级核对及重要外部补证；无独立规则编码附件，部分数值/引文需降级，非样机或全量代表性统计。正式[候选分析](../02-research/P3-02-concept-shortlist.md)；原图待G02回传。
