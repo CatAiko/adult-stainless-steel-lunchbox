@@ -1,0 +1,32 @@
+target_row,review_id,source_asin,review_date,rating_1_5,variant_text,context,evidence_note_zh
+1,RIAJVKXXKSO54,B0716B2ZFK,2024-08-03,1,未知,A,日常通勤喜爱传统叠层，但一月扣件坏后备餐中断
+2,R2AYKEN48X6MDM,B0716B2ZFK,2023-05-01,2,未知,A,工作带餐，保温期待落空、扣松、不敢装液体、厚三明治被压
+3,RJLVNU19K1CZV,B0716B2ZFK,2024-10-23,5,未知,A,工作使用，底层三明治上层水果插杯坚果，包内无漏
+4,R2MK28XFNFXFT6,B0716B2ZFK,2024-07-14,5,未知,A,丈夫每天带工作餐，扣牢且果汁食物未漏；指印和液体限制
+5,RFUP034YCX3IY,B086VGB1LN,2025-05-21,2,Size: 40oz|Color: Silver,A,通勤包外不漏但活动隔板移动、午餐全部混在一起
+6,R11OD6PTQOXEUR,B086VGB1LN,2025-02-15,2,Size: 40oz|Color: Silver,M,妻子及本人旧款、此次为儿子；新扣松，怕漏，不能归为成人新款实际失败
+7,R7KV4C956F99I,B086VGB1LN,2026-08-22,5,Size: 27oz|Color: Silver,A,自述带工作午餐也冰箱存储；27oz轻巧
+8,R4Y0G2OV2HJ4C,B086VGB1LN,2026-06-03,5,Size: 47oz|Color: Silver,A,47oz装沙拉工作满意，轻便防漏
+9,RHC99H3LKV49I,B096WC6V2Z,2026-03-18,1,Color: Aqua,M,家中成人与儿童均难开；描述丈夫强力开盖，不能推断伤害
+10,R2RPGFPKK60AMM,B096WC6V2Z,2024-10-11,2,Color: Aqua,A,工作午餐减塑购买动机，首次按说明机洗涂层剥落
+11,R2YB1538FFD7ML,B096WC6V2Z,2026-09-04,5,Color: Stainless Steel,A,丈夫带餐满意，无具体性能
+12,R2KV53GXPUWJA4,B096WC6V2Z,2025-10-25,4,Color: Rose Gold,U,家庭使用体验，分隔不足/移位、涂层磨损，偏好多容器；非确认成人场景
+13,R3601VA6MK47RZ,B09KTLWGXH,2023-07-14,4,Color: Blue,A,满意并拟用于工作午餐，价值感
+14,R7HDXOHYQI3AK,B09KTLWGXH,2023-03-16,4,Color: Pink,U,泛称工作适用，实际场景不明
+15,R1R7G9DAN2K8AX,B09TGDV8DX,2026-02-27,1,Color: Orange|Size: 27oz / 800ml,U,关键词假命中（希望产品有效）；盖难保持、机洗变形，独立酱杯好用
+16,R2YWDZGIYJADYN,B0BYPFQJ85,2026-04-21,5,Size: Large Bowl (950ml),A,950ml碗工作每日用，易洗、不漏、微波认可；薄钢凹痕但接受
+17,R2GZZRQZ2Q4QJ9,B0BYPFQJ85,2026-04-10,5,Size: Medium Box (900ml),S,替换微波餐盒，热后盖难开、取手空间小，堆叠收纳方便
+18,R3OPC0UVX644P0,B0D1C2FHH4,2025-09-21,4,Size: 3 Layers,U,泛称长时间工作适用，未明确本人工作实际使用
+19,RJLSBI6SMXCOC,B0D1C2FHH4,2025-07-10,5,Size: 3 Layers,A,工作同事评价，轻食三层、手提、独立小杯、不漏
+20,R1BGJ5CVQBMRUJ,B0DP9N87TP,2026-08-04,5,Color: Brown|Size: 47oz / 1.4L,A,丈夫午餐47oz，轻便易洗、背包不漏
+21,R2W7K15VL0DDA7,B0DP9N87TP,2026-07-26,4,Color: Green|Size: 27oz / 0.8L,A,工作卡车内使用，800ml选定变体，固定分隔难放某些食物
+22,R1BBG5JZ3OSTQS,B0DSJ6Q7RP,2026-10-31,5,Color: Blue|Size: 27oz (800ml),U,泛称work school等，实际成人不明
+23,R2JPV83JZKEZFB,B0DSJ6Q7RP,2026-09-23,5,Color: Blue|Size: 27oz (800ml),U,泛称work school等，实际成人不明
+24,R2TKUY27149UTC,B0G4PND9J8,2026-08-31,5,Color: Vanilla: 42 OZ Lunch Box Set,U,泛称带工作餐及微波，无明确使用经历
+25,R27K43BX9UJFOQ,B0G4PND9J8,2026-08-23,5,Color: Vanilla: 42 OZ Lunch Box Set,A,丈夫带餐满意，42oz变体；拟另买给孩子，仍为当前成人场景
+26,R2K2UCPXGPH3HG,B0GXZ5QS9Z,2026-08-30,5,Color: Green|Item Package Quantity: 1,S,自用餐的语义指示，介绍四格/餐具仓/独立酱杯，工作场景不明确
+27,R3QG2BG3YXJPFN,B0GXZ5QS9Z,2026-08-27,5,Color: Green|Item Package Quantity: 1,U,泛称办公学校，正文复述标题，弱证据
+28,R398YDIHMLWOBX,B0GY62ZK4H,2026-09-01,5,Color: Navy,A,明确我的工作午餐，尺寸和清洗满意；儿童倾向商品也可能成人用
+29,R193W7SNUP57CD,B0GY62ZK4H,2026-07-29,5,Color: Navy,M,自用工作并买给孩子上学；审美不满意但功能价值足
+30,R2OKQ156E5PN5D,B0H2CHMHKP,2026-09-09,5,Color: Vanilla|Set name: Medium set Of Three: 40 OZ + 2* 9 OZ,U,泛称成人儿童及工作，无明确实际年龄与使用场景
+31,R3PFSAHGXKRH88,B0H2CHMHKP,2026-09-03,5,Color: Vanilla|Set name: Medium set Of Three: 40 OZ + 2* 9 OZ,U,购买套件但泛称适用work school，认可收纳和酱杯；非明确成人场景

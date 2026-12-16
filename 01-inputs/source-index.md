@@ -23,3 +23,6 @@ S001 已读取转写全文、引用索引，三组PNG已下载并视觉检查（
 
 ## P1-Data-01（2026-12-15 PT）
 S006：用户上传 [Adult_Stainless_Steel_Lunchbox_P1_ChatGPT_Analysis_Lite_20261215.zip](https://chatgpt.com/library?file_id=libfile_76becc5de4c48191a3de6bf2d88a9868&account_id=personal)，5,812,698 bytes，SHA256 fc6f71b072bf25925e4b0579dbba6d6ac1809de035178454210717b36c9cdead。SS 2026-12-15快照/月历史、POE更新12-13（评论/退货12-06）。完整原始文件和截图留用户本地，未重取全量包核实Lite“无损”声明。原包不覆盖；用于本轮正式研究 [P1-02](../02-research/P1-02-market-deep-research.md)。原始Amazon逐条评论/供应商报价及样机仍待取得。
+
+## P2-Data-01（2026-12-15 PT，采集日期源标2026-12-16）
+S007：用户上传 [Adult_Stainless_Steel_Lunchbox_P2_VOC_Lite_20261216.zip](https://chatgpt.com/library?file_id=libfile_5e83d68e39bc81918eef954668c756f2&account_id=personal)，SHA256 659597d137ae132eab1b525e223592363daaa9cd26cb7aaec91c10eb60f9cde4。6文件CRC通过；目标24条与P1一致；2994条唯一review_id合并表、370精选、采集日志及说明。日志报告23/24成功、133共享去重，原始XLSX用户本地保留；本轮未独立访问每条Amazon评论。精选与全量字段精确匹配，采集页与购买变体不等同。原始包不覆盖、不把全文评论复制入仓库。研究：[P2-01](../02-research/P2-01-consumer-voc-deep-research.md)，含401条审阅（370主样本＋31定向补强），编码与复算文件。供应商报价及样机仍未取得。

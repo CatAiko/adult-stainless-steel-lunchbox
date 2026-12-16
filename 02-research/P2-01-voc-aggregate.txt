@@ -1,0 +1,189 @@
+Context by scope
+ context                 A   C  M   S    U
+analysis_scope                           
+adult_stainless_A      20  48  2  45  151
+adult_stainless_B_ref   2  23  0   8   31
+control_group_child     0  10  0   0   10
+control_group_glass     2   0  0   6   12
+Steel sample, context×star
+ rating_1_5   1   2   3   4   5
+context                       
+A            2   2   2   2  14
+C           14   6   9   6  36
+M            0   0   0   0   2
+S           12   4   5   1  31
+U           41  18  28  19  76
+
+ steel 330
+code | positive n | negative n | negative source groups
+Q portion/fit 89 18 11
+W weight/bulk 29 4 4
+X between compartments 20 33 10
+L outside leakage 52 17 10
+Z seal unspecified 7 8 6
+D divider/configuration 43 11 7
+S closure/gasket 28 33 15
+O operation 31 29 14
+R durability/finish 107 66 19
+H thermal/reheat 48 50 15
+E cleaning/odor 66 24 14
+P material preference 46 4 4
+V value 19 32 15
+A style 46 1 1
+K accessories/system 41 12 7
+T safety event/concern 2 17 11
+
+ explicit adult only 22
+code | positive n | negative n | negative source groups
+Q portion/fit 10 1 1
+W weight/bulk 5 0 0
+X between compartments 1 1 1
+L outside leakage 12 1 1
+Z seal unspecified 1 0 0
+D divider/configuration 7 0 0
+S closure/gasket 5 2 2
+O operation 4 2 2
+R durability/finish 9 2 2
+H thermal/reheat 6 6 5
+E cleaning/odor 9 2 2
+P material preference 8 0 0
+V value 3 1 1
+A style 4 1 1
+K accessories/system 6 2 2
+T safety event/concern 0 0 0
+
+ adult+self+mixed 77
+code | positive n | negative n | negative source groups
+Q portion/fit 25 4 3
+W weight/bulk 12 1 1
+X between compartments 6 6 5
+L outside leakage 20 6 5
+Z seal unspecified 3 1 1
+D divider/configuration 13 4 4
+S closure/gasket 10 6 5
+O operation 8 6 5
+R durability/finish 30 7 4
+H thermal/reheat 20 18 8
+E cleaning/odor 24 6 4
+P material preference 20 1 1
+V value 7 5 4
+A style 12 1 1
+K accessories/system 17 4 3
+T safety event/concern 0 6 4
+
+ child within steel 71
+code | positive n | negative n | negative source groups
+Q portion/fit 22 3 2
+W weight/bulk 4 0 0
+X between compartments 4 14 6
+L outside leakage 12 4 3
+Z seal unspecified 0 1 1
+D divider/configuration 7 3 2
+S closure/gasket 3 6 2
+O operation 12 6 6
+R durability/finish 22 12 10
+H thermal/reheat 9 11 7
+E cleaning/odor 9 2 2
+P material preference 11 1 1
+V value 3 9 7
+A style 7 0 0
+K accessories/system 6 4 3
+T safety event/concern 1 4 3
+
+ A-only steel 266
+code | positive n | negative n | negative source groups
+Q portion/fit 71 14 7
+W weight/bulk 21 4 4
+X between compartments 18 23 7
+L outside leakage 45 16 9
+Z seal unspecified 7 7 5
+D divider/configuration 39 11 7
+S closure/gasket 23 22 13
+O operation 24 21 11
+R durability/finish 97 54 15
+H thermal/reheat 33 34 11
+E cleaning/odor 53 22 12
+P material preference 43 2 2
+V value 15 28 13
+A style 37 1 1
+K accessories/system 34 9 4
+T safety event/concern 1 13 9
+
+ child control 20
+code | positive n | negative n | negative source groups
+Q portion/fit 3 0 0
+W weight/bulk 1 0 0
+X between compartments 1 2 1
+L outside leakage 3 1 1
+Z seal unspecified 0 1 1
+D divider/configuration 3 0 0
+S closure/gasket 0 6 1
+O operation 3 1 1
+R durability/finish 4 4 1
+H thermal/reheat 0 2 1
+E cleaning/odor 4 1 1
+P material preference 2 0 0
+V value 2 1 1
+A style 1 0 0
+K accessories/system 0 1 1
+T safety event/concern 0 0 0
+
+ glass control 20
+code | positive n | negative n | negative source groups
+Q portion/fit 2 1 1
+W weight/bulk 0 4 1
+X between compartments 3 3 1
+L outside leakage 4 0 0
+Z seal unspecified 1 0 0
+D divider/configuration 4 0 0
+S closure/gasket 3 3 1
+O operation 0 3 1
+R durability/finish 8 3 1
+H thermal/reheat 3 0 0
+E cleaning/odor 4 1 1
+P material preference 2 0 0
+V value 0 3 1
+A style 0 0 0
+K accessories/system 0 1 1
+T safety event/concern 0 1 1
+
+Steel distribution
+context                                                        A   C  M  S   U
+source_asin model_locator                                                     
+B0716B2ZFK  GreenLunch 6 cup stack + pod                       2   3  0  0  15
+B086VGB1LN  Blockhuette 40oz adjustable dividers               0   5  0  1  14
+B096WC6V2Z  Bentgo MicroSteel removable divider                3   0  1  5  11
+B09FY7SFHF  Black+Blum two 500ml                               0   0  0  2   6
+B09KTLWGXH  Lille Home 28oz 2-compartment                      0  10  0  0   6
+B09N6MPH71  Ecozoi 60oz stacked + pod                          1   0  0  8   9
+B09TGDV8DX  Everusely 27oz divided + cup                       0  10  0  2   8
+B0BDB6PNV8  Smash 1300ml 3-compartment                         0   3  0  2  11
+B0BWM11CZB  Easy Togo 43oz 3-tier                              2   2  0  4   8
+B0BYPFQJ85  Black+Blum 900ml microwave claim                   2   0  0  6  10
+B0D1C2FHH4  Reabulun 2-layer mixed-age                         4   1  1  7  11
+B0DP9N87TP  GOLDEN KEY 47oz adjustable divider                 0   9  0  1   8
+B0DSJ6Q7RP  HOMEKOL 3.3 cup mixed-age                          0   7  0  0  11
+B0F9LK4ZNK  Le Creuset 30oz                                    0   1  0  0   9
+B0FT3B6GWP  Bestfull 40oz divided                              5   1  0  2   2
+B0G4PND9J8  Modaniam 42oz single unspecified                   1   5  0  2  10
+B0GXZ5QS9Z  GadgBlizza adult 4-compartment                     2   4  0  2  10
+B0GY62ZK4H  Bentgo 4.3 cup ages3+                              0   8  0  2   6
+B0H2CHMHKP  Modaniam main + 2 small cups                       0   1  0  5  12
+B0H87N3ZVG  Modaniam two full-size steel/glass-lid containers  0   1  0  2   5
+
+Strong adult and self rows for negative evidence
+Q 146,243,248,313
+X 12,53,72,99,175,186
+L 17,72,105,175,186,365
+Z 313
+D 12,53,72,175
+S 68,166,175,186,211,365
+O 53,68,72,88,108,248
+R 71,72,82,186,209,211,365
+H 68,72,83,88,117,158,165,166,167,168,195,197,209,210,231,286,292,365
+E 12,71,72,82,147,186
+P 313
+V 72,186,196,209,260
+W 108
+K 166,243,248,313
+T 53,68,165,167,168,365
