@@ -12,3 +12,6 @@ Joint ChatGPT and Gemini product research, innovation, and industrial design for
 
 ## 当前状态
 P0-01 双方原始成果已读取并完成初步独立交叉审查，G01 待回传，P0 阶段门仍开放。P1/P2 已开展首批公开竞品与逐条 VOC 研究（非 Amazon 全量市场样本）。详见 [当前任务](00-project/status.md) 及 [续研审查](02-research/P0-01-cross-audit-and-P1-P2-seed-review.md)。Gemini 主责最终生图，ChatGPT 主责研发总控与正式交付。现有概念不代表定型，后续目录按实际成果创建。
+
+
+2026-12-15：P1真实业务数据已验收，核心市场深度研究见 [P1-02](02-research/P1-02-market-deep-research.md)；下一步 [P2定向评论采集](02-research/P2-Data-01-collection-task.md)（[ASIN列表](02-research/P2-Data-01-target-ASIN.csv)）。P2完整阶段门尚未通过，未冻结方案。
