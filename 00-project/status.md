@@ -43,3 +43,5 @@
 - [VOC深度报告](../02-research/P2-01-consumer-voc-deep-research.md)，[370条编码](../02-research/P2-01-voc-coded.csv)，[复算脚本](../02-research/P2-01-analyze-voc.py)及[汇总](../02-research/P2-01-voc-aggregate.txt)。钢330条分层为成人明确22、自用53、共用2、儿童71、未知182；其他40控制组不混入。额外定向31条补强（16明确成人），[逐条记录](../02-research/P2-01-adult-screen-coded.csv)及[选择脚本](../02-research/P2-01-adult-screen.py)。全程非随机样本，不输出成人市场份额、偏好率、故障率。
 - 核心机会：真实装餐适配、外漏与格间隔离分别验证、可靠耐用易洁、低塑料及紧凑便携。热餐需求分群，微波与保温未经验证不能承诺。多路线保留、[P3概念验证任务](../02-research/P3-01-concept-validation-plan.md)；不冻结层数、尺寸、材料、价格及外观。
 - 数据验收通过；P2探索性交付通过；P0 G01未见返回稿（Drive协作目录本轮回读只有任务文件），Gemini实际独立评审、工厂报价、样机、成人愿付价及合规/热功能仍缺。可开展 P3 概念研究，不通过最终选型及立项门。无需重复大规模数据采集。
+
+- P2正式交付提交 a68305cc52a333352de091d570f24bed8b2356d7 已逐文件精确回读（9文件）并验证main。原始Lite ZIP另存项目私有Drive原始研究目录，[原包](https://drive.google.com/file/d/1ajqmQGkjEaCOP5UZhn1a6hgz_22fSthL/view)，目录回读476318 bytes与本地一致，未更改共享状态（未重新下载校验SHA）。[G01](https://docs.google.com/document/d/1Av9rbhU6fMC1bDSvHG0Duwel1I083x_OxmCPXd_AOeY/edit) 追加数据源、固定提交链接和先独立审查再比较的任务，原文及新增段落逐段回读通过；Gemini实际读取/执行/返回仍未验证。

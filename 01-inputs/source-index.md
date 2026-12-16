@@ -26,3 +26,5 @@ S006：用户上传 [Adult_Stainless_Steel_Lunchbox_P1_ChatGPT_Analysis_Lite_202
 
 ## P2-Data-01（2026-12-15 PT，采集日期源标2026-12-16）
 S007：用户上传 [Adult_Stainless_Steel_Lunchbox_P2_VOC_Lite_20261216.zip](https://chatgpt.com/library?file_id=libfile_5e83d68e39bc81918eef954668c756f2&account_id=personal)，SHA256 659597d137ae132eab1b525e223592363daaa9cd26cb7aaec91c10eb60f9cde4。6文件CRC通过；目标24条与P1一致；2994条唯一review_id合并表、370精选、采集日志及说明。日志报告23/24成功、133共享去重，原始XLSX用户本地保留；本轮未独立访问每条Amazon评论。精选与全量字段精确匹配，采集页与购买变体不等同。原始包不覆盖、不把全文评论复制入仓库。研究：[P2-01](../02-research/P2-01-consumer-voc-deep-research.md)，含401条审阅（370主样本＋31定向补强），编码与复算文件。供应商报价及样机仍未取得。
+
+S007 同一原始Lite ZIP 已上传项目私有 Drive Original Research：[原文件](https://drive.google.com/file/d/1ajqmQGkjEaCOP5UZhn1a6hgz_22fSthL/view)，目录读取名称、MIME、文件ID及476318 bytes与源一致，不更改权限；上传后尚未重新下载比对哈希。Gemini G01文档已增加此链接，实际对方访问和回传待验证。
