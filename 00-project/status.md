@@ -1,6 +1,6 @@
 # 当前任务与决策记录
 
-**最新状态（2026-12-16 PT）**：G01 已交叉审查（有条件验收）；P1/P2 探索性研究与 P3 纸面初筛完成；G02 已发出协作任务文档，待用户在 Gemini 触发并回传。未完成最终选型、立项及样机验证。下文保留历史任务记录，不代表最新待办。
+**最新状态（2026-12-16 PT）**：G02 实际回传并完成独立交叉审查（有条件验收）；P3 概念比较完成，进入 P4 候选产品定义。RC 首发优先研究假设、RB 差异挑战、RA 对照，未最终选型。G03 私有 Drive 任务已创建待触发；尚无样品/报价/消费者验证，不冻结规格或启动模具。下文保留历史。
 
 当前阶段 P0；下一任务：独立恢复与审查双方原始成果。
 
@@ -55,3 +55,9 @@
 - [G02 Gemini概念和视觉表达任务](../02-research/G02-gemini-concept-task.md)，先三案独立表达，每案少量母图及开盖图，不能视为定案；最终效果图仍由Gemini主责。P3已完成纸面初筛，待G02方案/图稿和实物验证/商业成本/用户路线决策；不启动量产开模。P4定义、P5工业设计与工程、P6 Gemini最终图集、P7立项交付依章程执行。
 
 - [G02 Drive 协作任务](https://docs.google.com/document/d/10l6FLJ5dmCoqtMzyYNzM-VRDVJSFXiIczAabPOPHLbc/edit) 已实际创建于原项目协作目录，23/23非空段落逐段回读一致；正式任务基线 7644a0c694cfa82579919e48d6eead695c031007。待用户在原 Gemini 对话触发；不宣称 Gemini 已读取或自动执行 G02。
+
+## 2026-12-16 PT｜G02回传独立验收 / P4候选定义
+- [G02原稿](https://docs.google.com/document/d/1rHWJTaKP8SDSDyadKKXqo5QibnXT9LF0jwURawHnLmM/edit)及6张原PNG所在[私有协作目录](https://drive.google.com/drive/folders/1ShVGxqThrgsgYvxsv2i0D4lAh_TmeDL7)实际读取，六张2336×1752原字节SHA256逐一匹配；[资产登记](../02-research/G02-assets.json)。原图保留。10条直接引用评论及#248原表核查；纠正变体、因果归因、整果净高及清洗件数等。
+- [G02交叉审查](../02-research/P3-03-G02-cross-review.md)、[几何计算](../02-research/P3-03-geometry.py)与[复算](../02-research/P3-03-geometry-output.txt)完成；概念资产有条件通过、P3可移至P4候选定义，不等于最终选型/工业定型。R-C首发研究假设，R-B差异挑战，R-A基准；C5条件备选。无实测、报价、用户愿付/偏好，不冻结功能、材料、容量、尺寸、价格、重量或最终图稿。
+- [P4候选定义](../02-research/P4-01-candidate-definition.md)含具体产品价值、构成、设计推导及最小决策验证。未批准模具或量产；先G03有限重点表达，然后实际样本/报价/关键业务决策。Gemini仍主责全部最终视觉。
+- [G03正式任务](../02-research/G03-gemini-refinement-task.md)已创建于[原私有Drive协作目录文档](https://docs.google.com/document/d/1cKQ2OWyWp9kFvgfdOZztz6hQdf29CGMnvCIvOLfejQs/edit)，包含G01、P3-02、P3-03、P4-01全文附录，198/198非空段落回读一致，修复私有GitHub不可读造成的传递缺口（未更改权限；Gemini实际读取仍待触发验证）。

@@ -1,0 +1,128 @@
+{
+  "source_folder": "https://drive.google.com/drive/folders/1ShVGxqThrgsgYvxsv2i0D4lAh_TmeDL7",
+  "source_doc": "https://docs.google.com/document/d/1rHWJTaKP8SDSDyadKKXqo5QibnXT9LF0jwURawHnLmM",
+  "source_revision": "AIABs580buoOJoithupZn5qLfeJ6aSqfvFB1dqQZpmvneV78HYZcHbg2p2u987lIBlVn5naHd7XZgovvTyZOkwTRFVFhwIf4G5DgLhyweEE",
+  "verified": "2026-12-16 PT",
+  "files": [
+    {
+      "route": "RA",
+      "state": "closed",
+      "filename": "RA_DAILY_CORE_01_closed_master.png",
+      "id": "1ee42-jL0TGqor2D-Vz9T73WEwMcXDmRu",
+      "source_url": "https://drive.google.com/file/d/1ee42-jL0TGqor2D-Vz9T73WEwMcXDmRu/view?usp=drivesdk",
+      "sha256": "92e374db22834316908475f15646ef420d5474ca0a9667e4997cd7c8d99861fb",
+      "verified_download_sha256": "92e374db22834316908475f15646ef420d5474ca0a9667e4997cd7c8d99861fb",
+      "size_bytes": 2700442,
+      "format": "PNG",
+      "width": 2336,
+      "height": 1752,
+      "mode": "RGB",
+      "upper_left_rgb": [
+        252,
+        254,
+        253
+      ],
+      "status": "original concept only; no production freeze"
+    },
+    {
+      "route": "RA",
+      "state": "open",
+      "filename": "RA_DAILY_CORE_02_open_components.png",
+      "id": "1khqarOKeQCZh7bvnxyb-lvW_OvCYB6eE",
+      "source_url": "https://drive.google.com/file/d/1khqarOKeQCZh7bvnxyb-lvW_OvCYB6eE/view?usp=drivesdk",
+      "sha256": "0220f52481b88a3856facb032ecdceabe2b14ac65006ca2b2c7746b626bfef3d",
+      "verified_download_sha256": "0220f52481b88a3856facb032ecdceabe2b14ac65006ca2b2c7746b626bfef3d",
+      "size_bytes": 2834522,
+      "format": "PNG",
+      "width": 2336,
+      "height": 1752,
+      "mode": "RGB",
+      "upper_left_rgb": [
+        252,
+        254,
+        253
+      ],
+      "status": "original concept only; no production freeze"
+    },
+    {
+      "route": "RB",
+      "state": "closed",
+      "filename": "RB_MEAL_DUO_01_closed_master.png",
+      "id": "1pdTrj8loV0h54ec59K3k6WQws_JXRgAe",
+      "source_url": "https://drive.google.com/file/d/1pdTrj8loV0h54ec59K3k6WQws_JXRgAe/view?usp=drivesdk",
+      "sha256": "6018cec67b9b853e5a49b88c27b99961d189695317a015e0ff869db373246c8f",
+      "verified_download_sha256": "6018cec67b9b853e5a49b88c27b99961d189695317a015e0ff869db373246c8f",
+      "size_bytes": 3112045,
+      "format": "PNG",
+      "width": 2336,
+      "height": 1752,
+      "mode": "RGB",
+      "upper_left_rgb": [
+        251,
+        253,
+        252
+      ],
+      "status": "original concept only; no production freeze"
+    },
+    {
+      "route": "RB",
+      "state": "open",
+      "filename": "RB_MEAL_DUO_02_open_components.png",
+      "id": "1ROVr8fR3LokeeTMHZk7NZ21VZ-ggIpfw",
+      "source_url": "https://drive.google.com/file/d/1ROVr8fR3LokeeTMHZk7NZ21VZ-ggIpfw/view?usp=drivesdk",
+      "sha256": "17dbb51e532dbf35091dbcb0ca8c833fca2b93080861fdfbc148f4a0b9c8b9e4",
+      "verified_download_sha256": "17dbb51e532dbf35091dbcb0ca8c833fca2b93080861fdfbc148f4a0b9c8b9e4",
+      "size_bytes": 2616338,
+      "format": "PNG",
+      "width": 2336,
+      "height": 1752,
+      "mode": "RGB",
+      "upper_left_rgb": [
+        255,
+        255,
+        255
+      ],
+      "status": "original concept only; no production freeze"
+    },
+    {
+      "route": "RC",
+      "state": "closed",
+      "filename": "RC_MEAL_MAP_01_closed_master.png",
+      "id": "1Ap0baBEzsXd8jAyxGq4JnyEocS4_JHt8",
+      "source_url": "https://drive.google.com/file/d/1Ap0baBEzsXd8jAyxGq4JnyEocS4_JHt8/view?usp=drivesdk",
+      "sha256": "9b390038af844a7793cc67a8e5513d955cc5fa2d8d0c4270954d663a9c739534",
+      "verified_download_sha256": "9b390038af844a7793cc67a8e5513d955cc5fa2d8d0c4270954d663a9c739534",
+      "size_bytes": 2662110,
+      "format": "PNG",
+      "width": 2336,
+      "height": 1752,
+      "mode": "RGB",
+      "upper_left_rgb": [
+        253,
+        255,
+        254
+      ],
+      "status": "original concept only; no production freeze"
+    },
+    {
+      "route": "RC",
+      "state": "open",
+      "filename": "RC_MEAL_MAP_02_open_components.png",
+      "id": "1jJjrYkYjaNjokpacAYlFrGpgmd5AwRLS",
+      "source_url": "https://drive.google.com/file/d/1jJjrYkYjaNjokpacAYlFrGpgmd5AwRLS/view?usp=drivesdk",
+      "sha256": "497cc96d3f51c85f500eb7d6d84159a73357f632d094dea28b74dc946bbea740",
+      "verified_download_sha256": "497cc96d3f51c85f500eb7d6d84159a73357f632d094dea28b74dc946bbea740",
+      "size_bytes": 2678870,
+      "format": "PNG",
+      "width": 2336,
+      "height": 1752,
+      "mode": "RGB",
+      "upper_left_rgb": [
+        255,
+        255,
+        255
+      ],
+      "status": "original concept only; no production freeze"
+    }
+  ]
+}

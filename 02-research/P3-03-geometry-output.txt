@@ -1,0 +1,22 @@
+A base                    190x130x52  limit=1284.4 mL  illustrative=1091.7 mL  whole 55/65 mm height=False/False
+A deeper                  190x130x60  limit=1482.0 mL  illustrative=1259.7 mL  whole 55/65 mm height=True/False
+B main                    182x126x48  limit=1100.7 mL  illustrative=935.6 mL  whole 55/65 mm height=False/False
+B full-foot aux           182x126x26  limit=596.2 mL  illustrative=506.8 mL  whole 55/65 mm height=False/False
+B full-foot aux deep      182x126x28  limit=642.1 mL  illustrative=545.8 mL  whole 55/65 mm height=False/False
+B compact aux reference   130x100x36  limit=468.0 mL  illustrative=397.8 mL  whole 55/65 mm height=False/False
+C overall                 202x144x48  limit=1396.2 mL  illustrative=1186.8 mL  whole 55/65 mm height=False/False
+A with 110/130mL accessory bounding envelope (not displacement) 998.2 981.2
+C 65/19/16 ratio (illustrative before detailed wall space) 771.4 225.5 189.9
+C projected main width/length if full short side: 131.3 144 mm; auxiliary 70.7x72mm before walls
+A                                      1.568 L external bounds  delta vs A=+0.0%
+B stack                                2.193 L external bounds  delta vs A=+39.9%
+C                                      1.828 L external bounds  delta vs A=+16.6%
+B compact auxiliary stack illustration 2.559 L external bounds  delta vs A=+63.2%
+price USD 24.99: landed cost ceiling base=5.41, stress=2.50
+price USD 29.99: landed cost ceiling base=7.66, stress=4.40
+price USD 34.99: landed cost ceiling base=9.91, stress=6.30
+price USD 39.99: landed cost ceiling base=12.16, stress=8.20
+price USD 44.99: landed cost ceiling base=14.41, stress=10.10
+A base rough metal area 826.8 cm²; 0.45mm sheet 295.0 g excluded rim/curves/cup/seals/hardware
+B main rough metal area 754.3 cm²; 0.45mm sheet 269.2 g excluded rim/curves/cup/seals/hardware
+B full-foot aux rough metal area 618.8 cm²; 0.45mm sheet 220.8 g excluded rim/curves/cup/seals/hardware

@@ -31,3 +31,7 @@ S007 同一原始Lite ZIP 已上传项目私有 Drive Original Research：[原�
 
 ## G01 return（2026-12-16 PT）
 S008：[G01-return｜Gemini 独立市场补证、P2 评论反证与候选方案研发｜v1](https://docs.google.com/document/d/16-mf90SQboJSvXUaeWJpLMCo7BCB0zQd54w24T4MxH0/edit)，项目私有协作目录实际读取，379段（包含表格单元格），Docs revision AIABs59Jopoyt2nHLo6fDjUlmimdfW7MpDTW7hAm2YcoGoxWwkBqH1m_ZKBO1EPcpaaxt4iZHiRon5JiUOaiQWfECQLvFJQJTvvqUtGorv8。原文件不覆盖，G01人工回传验收有条件通过，[独立审查](../02-research/P0-01-G01-cross-review.md)含24条ID/日期/星级核对及重要外部补证；无独立规则编码附件，部分数值/引文需降级，非样机或全量代表性统计。正式[候选分析](../02-research/P3-02-concept-shortlist.md)；原图待G02回传。
+
+## G02 / G03 补充登记（2026-12-16 PT）
+- G02 原始概念说明与6张 PNG：[G02-return](https://drive.google.com/drive/folders/1ShVGxqThrgsgYvxsv2i0D4lAh_TmeDL7)；[原图逐件SHA256与Drive ID索引](../02-research/G02-assets.json)。正式审查[P3-03](../02-research/P3-03-G02-cross-review.md)，未覆盖原有资料。
+- G03：[Drive任务及完整正式输入](https://docs.google.com/document/d/1cKQ2OWyWp9kFvgfdOZztz6hQdf29CGMnvCIvOLfejQs/edit)；[任务源文件](../02-research/G03-gemini-refinement-task.md)，本轮已回读一致，待Gemini实际执行。未更改私有权限。
